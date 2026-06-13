@@ -1,0 +1,10 @@
+Buenas prácticas básicas de seguridad digital
+
+1. Proteger contraseñas:
+Usar contraseñas largas y complejas que combinen letras mayúsculas, minúsculas, números y símbolos. Nunca compartir contraseñas con otras personas y cambiarlas periódicamente. Utilizar un gestor de contraseñas para no reutilizar la misma en distintos servicios.
+
+2. No compartir credenciales:
+Las credenciales de acceso (usuario y contraseña) son personales e intransferibles. Compartirlas expone al sistema a accesos no autorizados y dificulta rastrear quién realizó cada acción. Cada persona debe tener su propio usuario y sus propios permisos.
+
+3. Mantener el software actualizado:
+Instalar regularmente las actualizaciones del sistema operativo y las aplicaciones. Las actualizaciones corrigen vulnerabilidades de seguridad conocidas que los atacantes podrían aprovechar para acceder al sistema sin autorización.

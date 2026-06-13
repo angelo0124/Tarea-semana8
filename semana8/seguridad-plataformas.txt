@@ -1,0 +1,16 @@
+Prácticas de seguridad para plataformas digitales comunitarias
+
+1. No exponer datos personales:
+Las plataformas comunitarias recopilan información de muchas personas. Es fundamental no mostrar públicamente datos sensibles como nombres completos, correos electrónicos, números de teléfono o direcciones. Solo deben ser accesibles para quienes realmente los necesiten.
+
+2. Proteger credenciales de administración:
+Las cuentas con permisos administrativos deben tener contraseñas fuertes y únicas. Activar la autenticación en dos pasos (2FA) agrega una capa adicional de seguridad para evitar que personas no autorizadas accedan al panel de control de la plataforma.
+
+3. Usar conexiones seguras (HTTPS):
+Toda comunicación entre los usuarios y la plataforma debe estar cifrada mediante HTTPS. Esto evita que terceros puedan interceptar datos como contraseñas o información personal mientras viajan por la red.
+
+4. Registrar accesos y actividad (logs):
+Mantener un registro de quién accede a la plataforma, cuándo y qué acciones realiza permite detectar comportamientos sospechosos. Los logs son una herramienta clave para auditar la seguridad e investigar incidentes.
+
+5. Limitar el acceso a información sensible:
+No todos los usuarios de una plataforma necesitan ver toda la información. Aplicar el principio de mínimo privilegio significa que cada persona solo accede a lo que necesita para su rol, reduciendo el riesgo de filtraciones o usos indebidos de datos.

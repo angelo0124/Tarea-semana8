@@ -1,0 +1,39 @@
+Pregunta 7 — Identificar información del sistema
+
+Comandos ejecutados:
+$ uname -a
+Resultado: Linux repl 6.18.34 #1-NixOS SMP PREEMPT_DYNAMIC Mon Jun  1 15:51:08 UTC 2026 x86_64 GNU/Linux
+
+$ whoami
+Resultado: runner
+
+---
+
+¿Qué información muestra cada comando?
+
+uname -a:
+Muestra información completa del sistema operativo y el kernel. Incluye:
+- El nombre del sistema operativo (Linux)
+- El nombre del host (nombre de la máquina)
+- La versión del kernel
+- La fecha en que fue compilado el kernel
+- La arquitectura del procesador (x86_64 = 64 bits)
+
+whoami:
+Muestra el nombre del usuario que está actualmente conectado y ejecutando comandos en la terminal.
+
+---
+
+¿Por qué es útil conocer esta información cuando se administra un servidor?
+
+Conocer la información del sistema es fundamental para la administración de servidores porque:
+
+1. Permite verificar qué versión del kernel está corriendo, lo cual es importante para saber si existen vulnerabilidades de seguridad que deban parchearse.
+
+2. Con "whoami" se confirma con qué usuario se están ejecutando los comandos, evitando accidentes al operar como administrador (root) sin darse cuenta.
+
+3. La arquitectura del procesador (x86_64) indica qué tipo de paquetes o binarios son compatibles con el sistema.
+
+4. La fecha de compilación del kernel ayuda a detectar si el sistema está desactualizado y necesita actualizaciones de seguridad.
+
+5. En entornos con múltiples servidores, "uname -a" permite identificar rápidamente en qué máquina se está trabajando.
